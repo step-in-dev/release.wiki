@@ -33,7 +33,7 @@ After starting the application, one or more addresses will be displayed. These a
 
 <img width="806" height="632" alt="image" src="https://github.com/user-attachments/assets/841d480e-05b3-463b-b401-22a0f7ddb0e7" />
 
-If Windows Firewall reports that it has blocked network access to the application, you should allow the connection.
+If Windows Firewall notifies you that it has blocked the application's network access, allow the application through the firewall on both private and public networks.
 
 <img width="532" height="385" alt="image" src="https://github.com/user-attachments/assets/3b71502f-5e7d-46e0-8748-02101db9fc8b" />
 
