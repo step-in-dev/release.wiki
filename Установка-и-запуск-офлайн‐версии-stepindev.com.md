@@ -29,7 +29,7 @@
 
 <img width="801" height="631" alt="image" src="https://github.com/user-attachments/assets/a3226305-b670-4d87-8b77-33b4c48e9699" />
 
-Если брандмауэр Windows сообщит о блокировке сетевого доступа к приложению, надо этот доступ разрешить
+Если брандмауэр Windows сообщит о блокировке сетевого доступа к приложению, надо этот доступ разрешить во всех сетях
 
 <img width="523" height="377" alt="image" src="https://github.com/user-attachments/assets/b4a1434b-df88-4eec-8c4b-29db4515542d" />
 
