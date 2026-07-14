@@ -11,7 +11,7 @@ After downloading either edition, open the file's **Properties** and **unblock**
 
 <img width="366" height="511" alt="image" src="https://github.com/user-attachments/assets/d5a29cf6-38db-470d-9643-b55f56dec2b1" />
 
-Both editions should be extracted to a folder with write permissions.
+Both editions should be extracted to a folder that is writable by the user who will run the application.
 
 ## Notes for the non-self-hosted Edition
 
@@ -37,4 +37,15 @@ If Windows Firewall notifies you that it has blocked the application's network a
 
 <img width="532" height="385" alt="image" src="https://github.com/user-attachments/assets/3b71502f-5e7d-46e0-8748-02101db9fc8b" />
 
+## Notes for the self-hosted Edition on Linux
+Executable file: `stepindev` in the root of the archive.
 
+If the machine has no graphical interface, you can start the console web server directly:
+
+1. Go to the `bin` folder in the extracted archive
+2. Start the `SidApi` application, setting the correct value of the `ASPNETCORE_ENVIRONMENT` environment variable and the required port. Full startup command: `ASPNETCORE_ENVIRONMENT=SelfHosted ./SidApi --urls "http://[::]:4283"`
+3. The site will be available via the machine’s IP address on the selected port. For example: http://192.168.1.147:4283/
+
+Make sure your firewall allows access to the machine on the selected port.
+
+Tested on Linux Mint 22.3; the console web server was additionally tested on Ubuntu Server 24.04.
