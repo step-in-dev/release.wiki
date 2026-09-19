@@ -49,3 +49,24 @@ If the machine has no graphical interface, you can start the console web server 
 Make sure your firewall allows access to the machine on the selected port.
 
 Tested on Linux Mint 22.3; the console web server was additionally tested on Ubuntu Server 24.04.
+
+## Troubleshooting
+
+### Launching the application again does nothing
+
+The offline version starts two programs:
+
+- `StepInDev.exe` – the graphical interface
+- `SidApi.exe` – data access
+
+Normally, closing the interface also closes `SidApi.exe`. If the interface crashes, `SidApi.exe` may stay in memory. In that case, launching the application again will do nothing.
+
+End all copies of `StepInDev.exe` and `SidApi.exe` in Task Manager, or restart the computer.
+
+### The offline version does not work when a system proxy is enabled
+
+If a system proxy is enabled on the computer and it also applies to local addresses, the offline version may stop working. Disable the proxy, or exclude local addresses from it.
+
+### The self-hosted edition is not reachable on the network (Windows)
+
+If other computers on the local network cannot open the site, you can configure Windows Firewall from the application: **Settings** -> **Configure Windows firewall**.
