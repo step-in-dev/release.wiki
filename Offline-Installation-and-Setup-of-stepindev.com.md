@@ -2,7 +2,10 @@
 
 The offline version is available in two editions:
 
-1. **step-in-dev-[version]-win-x64.zip** – must be installed and run on every computer.
+1. **step-in-dev-[version]-win-x64.zip** – the current version. It must be installed and run on every computer.
+   **StepInDev Next** is an experimental version of the same edition. It starts faster and uses less disk space and less RAM.
+   - **step-in-dev-[version]-win-x64.next.zip** – a Windows version
+   - **step-in-dev-[version]-linux-x64.next.zip** – a Linux version
 2. **step-in-dev-[version]-win-x64.self-hosted.zip** – only needs to be installed on a single computer; all other computers can access it through a web browser.
 
 ## General Information
@@ -11,13 +14,25 @@ After downloading either edition, open the file's **Properties** and **unblock**
 
 <img width="366" height="511" alt="image" src="https://github.com/user-attachments/assets/d5a29cf6-38db-470d-9643-b55f56dec2b1" />
 
-Both editions should be extracted to a folder that is writable by the user who will run the application.
+Extract each archive to a folder that is writable by the user who will run the application.
 
 ## Notes for the non-self-hosted Edition
 
 The `input()` function is not supported on pages that use the `p5` module.
 
 Adding the folder containing the extracted application to your antivirus exclusions can significantly improve startup time. If the application launches very slowly, consider using this option.
+
+## Notes for StepInDev Next
+
+StepInDev Next is an experimental version of the edition that must be installed and run on every computer. It starts faster and uses less disk space and less RAM.
+
+- **step-in-dev-[version]-win-x64.next.zip** – a Windows version. Executable file: `StepInDev.exe`
+- **step-in-dev-[version]-linux-x64.next.zip** – a Linux version. Executable file: `StepInDev` in the root of the archive
+
+The program depends on WebView2 on Windows and on libwebkit2gtk-4.1 on Linux. If the program does not start, install the missing dependency.
+
+- Windows: Microsoft Edge WebView2 Runtime. Download: https://go.microsoft.com/fwlink/p/?LinkId=2124703
+- Linux: the `libwebkit2gtk-4.1-0` package
 
 ## Notes for the self-hosted Edition
 
@@ -54,7 +69,7 @@ Tested on Linux Mint 22.3; the console web server was additionally tested on Ubu
 
 ### Launching the application again does nothing
 
-The offline version starts two programs:
+This applies to the current archive **step-in-dev-[version]-win-x64.zip**. That version starts two programs:
 
 - `StepInDev.exe` – the graphical interface
 - `SidApi.exe` – data access
