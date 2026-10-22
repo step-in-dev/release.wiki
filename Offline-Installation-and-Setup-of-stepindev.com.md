@@ -58,7 +58,7 @@ Executable file: `stepindev` in the root of the archive.
 If the machine has no graphical interface, you can start the console web server directly:
 
 1. Go to the `bin` folder in the extracted archive
-2. Start the `SidApi` application, setting the correct value of the `ASPNETCORE_ENVIRONMENT` environment variable and the required port. Full startup command: `ASPNETCORE_ENVIRONMENT=SelfHosted ./SidApi --urls "http://[::]:4283"`
+2. Start the `SidApi` application, setting the correct value of the `ASPNETCORE_ENVIRONMENT` environment variable and the required port. Full startup command: `ASPNETCORE_ENVIRONMENT=SelfHosted ./SidApi --urls "http://*:4283"`
 3. The website will be available via the machine’s IP address on the selected port. For example: http://192.168.1.147:4283/
 
 Make sure your firewall allows access to the machine on the selected port.
